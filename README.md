@@ -11,5 +11,5 @@ Educational .NET 10 / .NET 11 application security samples pairing realistic **V
 | --- | --- | --- | --- |
 | [Argument Injection in .NET CLI Wrappers: Missing Option Terminator Before Positional Arguments](topics/cliinvoke-argument-injection/README.md) | `cliinvoke-argument-injection` | `live` | `5353379` |
 | [CORS With Credentials: Fixing SetIsOriginAllowed(_ => true) in ASP.NET Core](topics/cors-credentials-setisoriginallowed/README.md) | `cors-credentials-setisoriginallowed` | `draft` | `5353243` |
-| [Open Redirects in ASP.NET Core Minimal APIs: Why StartsWith("/") Fails Review](topics/open-redirect-minimal-api/README.md) | `open-redirect-minimal-api` | `live` | `5417989` |
+| [Open Redirects in ASP.NET Core Minimal APIs: Why StartsWith("/") Fails Review](topics/open-redirect-minimal-api/README.md) | `open-redirect-minimal-api` | `draft` | `5417989` |
 <!-- SAMPLES_INDEX_END -->

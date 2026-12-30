@@ -2,7 +2,7 @@
 
 - **Slug:** `open-redirect-minimal-api`
 - **devto_article_id:** `5417989`
-- **status:** `live`
+- **status:** `draft`
 
 ## Running the Differential Test (.NET 10)
 
