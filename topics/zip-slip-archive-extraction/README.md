@@ -2,7 +2,7 @@
 
 - **Slug:** `zip-slip-archive-extraction`
 - **devto_article_id:** `5418073`
-- **status:** `live`
+- **status:** `draft`
 
 ## Running the Differential Test (.NET 10)
 
