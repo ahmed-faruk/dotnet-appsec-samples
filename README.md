@@ -7,5 +7,8 @@ Educational .NET 10 / .NET 11 application security samples pairing realistic **V
 ## Samples Index
 
 <!-- SAMPLES_INDEX_START -->
-_Samples will be listed here automatically as articles are published._
+| Topic | Slug | Status | dev.to ID |
+| --- | --- | --- | --- |
+| [Argument Injection in .NET CLI Wrappers: Missing Option Terminator Before Positional Arguments](topics/cliinvoke-argument-injection/README.md) | `cliinvoke-argument-injection` | `live` | `5353379` |
+| [CORS With Credentials: Fixing SetIsOriginAllowed(_ => true) in ASP.NET Core](topics/cors-credentials-setisoriginallowed/README.md) | `cors-credentials-setisoriginallowed` | `draft` | `5353243` |
 <!-- SAMPLES_INDEX_END -->
