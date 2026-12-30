@@ -1,7 +1,7 @@
 # Zip Slip in .NET Archive Extraction: Why Path.Combine With ZipArchiveEntry.FullName Fails (CWE-22)
 
 - **Slug:** `zip-slip-archive-extraction`
-- **devto_article_id:** `pending`
+- **devto_article_id:** `5418073`
 - **status:** `draft`
 
 ## Running the Differential Test (.NET 10)
