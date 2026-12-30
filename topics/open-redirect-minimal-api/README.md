@@ -1,7 +1,7 @@
 # Open Redirects in ASP.NET Core Minimal APIs: Why StartsWith("/") Fails Review
 
 - **Slug:** `open-redirect-minimal-api`
-- **devto_article_id:** `pending`
+- **devto_article_id:** `5417989`
 - **status:** `draft`
 
 ## Running the Differential Test (.NET 10)
