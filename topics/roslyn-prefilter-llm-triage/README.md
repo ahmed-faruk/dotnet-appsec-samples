@@ -1,7 +1,7 @@
 # Roslyn FromSqlRaw Pre-Filter + Microsoft.Extensions.AI: Stop Trusting Model SAFE Verdicts
 
 - **Slug:** `roslyn-prefilter-llm-triage`
-- **devto_article_id:** `pending`
+- **devto_article_id:** `5424498`
 - **status:** `draft`
 
 ## Running the Differential Test (.NET 10)
