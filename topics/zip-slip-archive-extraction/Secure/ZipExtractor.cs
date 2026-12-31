@@ -14,9 +14,10 @@ public static class ZipExtractor
             ? rootPath
             : rootPath + Path.DirectorySeparatorChar;
 
-        Directory.CreateDirectory(rootPath);
-
         using ZipArchive archive = new(zipStream, ZipArchiveMode.Read, leaveOpen: true);
+
+        // Pass 1: validate every entry before anything touches the disk.
+        var targets = new List<(ZipArchiveEntry Entry, string Target)>(archive.Entries.Count);
         foreach (ZipArchiveEntry entry in archive.Entries)
         {
             string candidate = Path.GetFullPath(Path.Combine(rootPath, entry.FullName));
@@ -28,19 +29,27 @@ public static class ZipExtractor
                     "Archive entry resolves outside the extraction root directory.");
             }
 
+            targets.Add((entry, candidate));
+        }
+
+        Directory.CreateDirectory(rootPath);
+
+        // Pass 2: extract only after the whole archive passed validation.
+        foreach ((ZipArchiveEntry entry, string target) in targets)
+        {
             if (string.IsNullOrEmpty(entry.Name))
             {
-                Directory.CreateDirectory(candidate);
+                Directory.CreateDirectory(target);
                 continue;
             }
 
-            string? directory = Path.GetDirectoryName(candidate);
+            string? directory = Path.GetDirectoryName(target);
             if (!string.IsNullOrEmpty(directory))
             {
                 Directory.CreateDirectory(directory);
             }
 
-            entry.ExtractToFile(candidate, overwrite: true);
+            entry.ExtractToFile(target, overwrite: true);
         }
     }
 }
